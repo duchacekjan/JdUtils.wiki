@@ -1,3 +1,10 @@
 ### Table of Content
 * [Home](https://github.com/duchacekjan/JdUtils/wiki)
 * [Examples](https://github.com/duchacekjan/JdUtils/wiki/Examples)
+  * [Extensions](https://github.com/duchacekjan/JdUtils/wiki/Examples#Extensions)
+    * [FindTemplatePart](https://github.com/duchacekjan/JdUtils/wiki/Examples#FindTemplatePart)
+    * [FindName](https://github.com/duchacekjan/JdUtils/wiki/Examples#FindName)
+    * [SetValueSafe](https://github.com/duchacekjan/JdUtils/wiki/Examples#SetValueSafe)
+    * [IfNotNull](https://github.com/duchacekjan/JdUtils/wiki/Examples#IfNotNull)
+    * [AndIfNotNull](https://github.com/duchacekjan/JdUtils/wiki/Examples#AndIfNotNull)
+    * [ExecuteCmd](https://github.com/duchacekjan/JdUtils/wiki/Examples#ExecuteCmd)
