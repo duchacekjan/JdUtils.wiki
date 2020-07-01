@@ -56,7 +56,7 @@ this.FindTemplateName<Button>("PART_Button")
 ```
 ## AndIfNotNull
 Extension executes method only when source object is not null. Practical use is when you want to assign event handler to part of the template.
-This method is extends **[IfNotNull](https://github.com/duchacekjan/JdUtils/wiki/examples#ifnotnull)** to support FluentAPI.
+This method is extends **[IfNotNull](https://github.com/duchacekjan/JdUtils/wiki/Examples#ifnotnull)** to support FluentAPI.
 ### Original:
 ```csharp
 var part = Template.FindName("PART_Button", this) as Button;
@@ -72,4 +72,32 @@ var part = this.FindTemplateName<Button>("PART_Button")
     {
         button.Click += OnPartButtonClick;
     });
+```
+## ExecuteCmd
+Extension safely executes ICommand.Execute method with checking for ICommand.CanExecute. Intended usage is for raising command from code behind.
+### Original:
+```csharp
+//Without parameter
+ICommand commandWithoutParameter;
+if (commandWithoutParameter?.CanExecute(null) == true)
+{
+    commandWithoutParameter.Execute(null);
+}
+//With parameter
+ICommand commandWithParameter;
+var parameter = 0;
+if (commandWithParameter?.CanExecute(parameter) == true)
+{
+    commandWithParameter.Execute(parameter);
+}
+```
+### With extension:
+```csharp
+//Without parameter
+ICommand commandWithoutParameter;
+commandWithoutParamters.ExecuteCmd();
+//With parameter
+ICommand commandWithParameter;
+var parameter = 0;
+commandWithParameter.ExecuteCmd(parameter);
 ```
