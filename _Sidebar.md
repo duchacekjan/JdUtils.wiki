@@ -1,4 +1,4 @@
-### Table of Content
+### Table of Contents
 * [Home](https://github.com/duchacekjan/JdUtils/wiki)
 * [Examples](https://github.com/duchacekjan/JdUtils/wiki/Examples)
   * [Extensions](https://github.com/duchacekjan/JdUtils/wiki/Examples#Extensions)
