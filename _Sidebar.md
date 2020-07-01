@@ -1,4 +1,3 @@
 ### Table of Content
-* A
-* B
-* C
+* [Home](https://github.com/duchacekjan/JdUtils/wiki)
+* [Examples](https://github.com/duchacekjan/JdUtils/wiki/Examples)
